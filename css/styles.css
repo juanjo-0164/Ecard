@@ -1,0 +1,262 @@
+/* ==========================================================
+   Paleta
+   ========================================================== */
+:root {
+  --fondo-pagina: #3F352C;
+  --fondo-tarjeta: #837260;
+  --arena: #A8966E;
+  --cafe: #7E6052;
+  --crema: #ECCAA5;
+  --tinta: #2B2118;
+  --texto-claro: #F4EFE6;
+  --boton-repo: #C5A47D;
+  --boton-live: #BA906A;
+  --borde-foto: #ECCAA5;
+
+  --fuente: "Space Grotesk", system-ui, sans-serif;
+  --fuente-cuerpo: "Inter", system-ui, sans-serif;
+  --radio: 14px;
+}
+
+/* ==========================================================
+   Base
+   ========================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--fuente-cuerpo);
+  color: var(--texto-claro);
+  background: var(--fondo-pagina);
+}
+
+:focus-visible {
+  outline: 3px solid var(--crema);
+  outline-offset: 3px;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+}
+
+/* ==========================================================
+   Tarjeta
+   ========================================================== */
+.tarjeta {
+  width: min(100%, 420px);
+  background: var(--fondo-tarjeta);
+  border-radius: var(--radio);
+  padding: 1.25rem;
+}
+
+/* ---------- Foto ---------- */
+.tarjeta__foto {
+  height: 170px;
+  border: 2px dashed var(--borde-foto);
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: rgba(63, 53, 44, 0.35);
+  overflow: hidden;
+}
+
+.tarjeta__foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tarjeta__foto-texto {
+  margin: 0;
+  font-weight: 600;
+}
+
+.tarjeta__foto-texto small {
+  font-weight: 400;
+  color: var(--crema);
+}
+
+/* ---------- Cabecera ---------- */
+.tarjeta__cabecera {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.tarjeta__logo {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid var(--crema);
+  display: grid;
+  place-items: center;
+  font-family: var(--fuente);
+  font-weight: 700;
+  color: var(--crema);
+}
+
+.tarjeta__identidad {
+  min-width: 0;
+}
+
+.tarjeta__nombre {
+  margin: 0;
+  font-family: var(--fuente);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--texto-claro);
+}
+
+.tarjeta__rol {
+  margin: 0.1rem 0 0;
+  font-size: 0.9rem;
+  color: var(--crema);
+}
+
+.tarjeta__superior {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.tarjeta__superior .tarjeta__foto {
+  margin-bottom: 0;
+}
+
+.tarjeta__qr {
+  height: 170px;
+  border-radius: 10px;
+  background: rgba(63, 53, 44, 0.35);
+  border: 2px solid var(--crema);
+}
+
+/* ---------- Enlaces ---------- */
+.tarjeta__enlaces {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+}
+
+.tarjeta__enlaces a {
+  color: var(--texto-claro);
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.tarjeta__enlaces a:hover {
+  border-bottom-color: var(--crema);
+}
+
+/* ---------- Título de sección ---------- */
+.tarjeta__titulo {
+  margin: 1.5rem 0 0.7rem;
+  font-family: var(--fuente);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--texto-claro);
+}
+
+/* ==========================================================
+   Lista de proyectos
+   ========================================================== */
+.proyectos {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.proyecto {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  background: var(--fila);
+  color: var(--tinta-fila);
+}
+
+.proyecto__numero {
+  font-family: var(--fuente);
+  font-weight: 700;
+  min-width: 1.4rem;
+  text-align: center;
+}
+
+.proyecto__info {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.proyecto__nombre {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.proyecto__tech {
+  margin: 0.1rem 0 0;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.proyecto__acciones {
+  display: flex;
+  gap: 0.35rem;
+}
+
+/* ---------- Botones ---------- */
+.boton {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.55rem;
+  border-radius: 6px;
+  text-decoration: none;
+  white-space: nowrap;
+  color: var(--tinta);
+}
+
+.boton--repo {
+  background: var(--boton-repo);
+}
+
+.boton--live {
+  background: var(--boton-live);
+}
+
+.boton--inactivo {
+  background: var(--boton-live);
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ==========================================================
+   Responsive
+   ========================================================== */
+@media (max-width: 380px) {
+  .tarjeta { padding: 1rem; }
+  .proyecto { grid-template-columns: auto 1fr; }
+  .proyecto__acciones { grid-column: 2; }
+}
+
+/* ==========================================================
+   Movimiento reducido
+   ========================================================== */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

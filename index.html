@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Juan Estrada</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="pagina">
+    <article class="tarjeta" id="tarjeta">
+
+      <div class="tarjeta__superior">
+        <!-- Foto -->
+        <div class="tarjeta__foto" id="foto">
+          <img src="assets/img/foto.jpg" alt="Foto de Juan Estrada">
+        </div>
+
+        <!-- QR: pega aquí tu código QR (por ejemplo <img src="assets/img/qr.png" alt="Código QR">) -->
+        <div class="tarjeta__qr" role="img" aria-label="Código QR"></div>
+      </div>
+
+      <header class="tarjeta__cabecera">
+        <div class="tarjeta__logo" aria-hidden="true">&lt;/&gt;</div>
+        <div class="tarjeta__identidad">
+          <h1 class="tarjeta__nombre" id="nombre"></h1>
+          <p class="tarjeta__rol" id="rol"></p>
+        </div>
+      </header>
+
+      <ul class="tarjeta__enlaces" id="enlaces"></ul>
+
+      <h2 class="tarjeta__titulo">Mis 10 Proyectos Clave (ADSO)</h2>
+      <ol class="proyectos" id="proyectos"></ol>
+    </article>
+  </main>
+
+  <script src="Ecard/js/datos.js"></script>
+  <script src="Ecard/js/app.js"></script>
+</body>
+</html>
