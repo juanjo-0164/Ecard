@@ -15,7 +15,7 @@
     $("rol").textContent = PERFIL.rol;
 
     $("enlaces").innerHTML = PERFIL.enlaces
-      .map(e => `<li><a href="${e.url}" target="_blank" rel="noopener">${e.texto}</a></li>`)
+      .map(e => `<li><a href="${e.url}" target="_blank" rel="noopener"><i class="${e.icono}" aria-hidden="true"></i> ${e.texto}</a></li>`)
       .join("");
   }
 

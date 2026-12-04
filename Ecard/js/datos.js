@@ -7,12 +7,11 @@ const PERFIL = {
   nombre: "Juan Estrada",
   rol: "Estudiante de ADSO",
   enlaces: [
-    { texto: "GitHub",   url: "https://github.com/juanjo-0164" },
-    { texto: "LinkedIn", url: "https://linkedin.com/in/tu-usuario" },
-    { texto: "Email",    url: "mailto:tu@correo.com" }
+    { texto: "GitHub",   url: "https://github.com/juanjo-0164",                                                        icono: "fa-brands fa-github" },
+    { texto: "LinkedIn", url: "https://www.linkedin.com/in/juan-jos%C3%A9-estrada-salazar-572a923ab",                  icono: "fa-brands fa-linkedin-in" },
+    { texto: "Email",    url: "mailto:juan.sena.0164@gmail.com",                                                       icono: "fa-solid fa-envelope" }
   ]
 };
-
 const PROYECTOS = [
   { nombre: "Zyra-",                 tecnologias: "Organización zyraia2026", repo: "https://github.com/zyraia2026-lab/Zyra-",              demo: null },
   { nombre: "aksum-zyra-sitio",      tecnologias: "Sitio de ZYRA",           repo: "https://github.com/juanjo-0164/aksum-zyra-sitio",       demo: null },

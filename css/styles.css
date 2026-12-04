@@ -260,3 +260,51 @@ body {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+/* QR dentro de un marco café, como en el diseño */
+.tarjeta__qr {
+  height: 170px;
+  border-radius: 10px;
+  background: #C5A47D;
+  border: 2px solid var(--borde-foto);
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.tarjeta__qr img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 4px;
+}
+/* Enlaces: sin recuadro al hacer clic, y alineados como en el diseño */
+.tarjeta__enlaces {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tarjeta__enlaces a {
+  outline: none;
+  border: none;
+  border-bottom: none;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.tarjeta__enlaces a:hover {
+  color: var(--crema);
+}
+
+/* El recuadro solo aparece cuando navegas con el teclado */
+.tarjeta__enlaces a:focus-visible {
+  outline: 2px solid var(--crema);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.tarjeta__enlaces i {
+  margin-right: 0.35rem;
+  font-size: 0.95rem;
+}
